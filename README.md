@@ -24,7 +24,7 @@ This script demonstrates simple linear regression using PyTorch. The objective i
 
 **Results**:
 - The scatter plot shows the original data points.
-- The red line represents the fitted linear regression model.
+- The red line represents the fitted linear regression model, illustrating how well the model has captured the underlying linear relationship between the input and output.
 
 ---
 
@@ -41,7 +41,7 @@ This script demonstrates logistic regression using PyTorch. The objective is to 
 
 **Results**:
 - The scatter plot shows the original data points colored by class.
-- The red line represents the sigmoid function output.
+- The red curve represents the sigmoid function output, which provides the probability of the input belonging to the positive class. This curve demonstrates the logistic regression model’s ability to separate the two classes.
 
 ---
 
@@ -57,8 +57,8 @@ This script demonstrates binary classification using a simple neural network in 
 - **Visualization**: The script plots the decision boundary along with the original data points.
 
 **Results**:
-- The contour plot shows the decision boundary learned by the model.
-- The scatter plot shows the original data points colored by class.
+- The contour plot shows the decision boundary learned by the model, highlighting regions where the model predicts class 0 or class 1.
+- The scatter plot shows the original data points colored by class, illustrating how well the model has learned to separate the two interleaving half circles.
 
 ---
 
@@ -68,31 +68,5 @@ This script demonstrates binary classification using a simple neural network in 
 
 This script demonstrates clustering using the K-Means algorithm implemented with PyTorch. The objective is to group data points into clusters based on similarity.
 
-- **Data generation**: The data is generated using the `make_blobs` function from scikit-learn, which creates clusters of points.
-- **Model**: A simple implementation of K-Means clustering with centroids as trainable parameters.
-- **Training**: The model is trained by minimizing the within-cluster sum of squares.
-- **Visualization**: The script plots the clustered data points and centroids.
-
-**Results**:
-- The scatter plot shows the data points colored by their assigned cluster.
-- The red "X" marks represent the centroids of each cluster.
-
----
-
-## Requirements
-
-- Python 3.x
-- PyTorch
-- Matplotlib
-- scikit-learn (for data generation in `classification.py` and `kmeans_clustering.py`)
-
-## Usage
-
-Run each script independently to see the respective machine learning task:
-
-```bash
-python linear_regression.py
-python logistic_regression.py
-python classification.py
-python kmeans_clustering.py
+- **Data generation**: The data is generated using the `make_blobs`
 
