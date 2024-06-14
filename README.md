@@ -68,5 +68,31 @@ This script demonstrates binary classification using a simple neural network in 
 
 This script demonstrates clustering using the K-Means algorithm implemented with PyTorch. The objective is to group data points into clusters based on similarity.
 
-- **Data generation**: The data is generated using the `make_blobs`
+- **Data generation**: The data is generated using the `make_blobs` function from scikit-learn, which creates clusters of points.
+- **Model**: A simple implementation of K-Means clustering with centroids as trainable parameters.
+- **Training**: The model is trained by minimizing the within-cluster sum of squares.
+- **Visualization**: The script plots the clustered data points and centroids.
+
+**Results**:
+- The scatter plot shows the data points colored by their assigned cluster, demonstrating the model's ability to group similar points together.
+- The red "X" marks represent the centroids of each cluster, indicating the central point of each group of data points. This helps to visually confirm the convergence of the K-Means algorithm and the effectiveness of the clustering process.
+
+---
+
+## Requirements
+
+- Python 3.x
+- PyTorch
+- Matplotlib
+- scikit-learn (for data generation in `classification.py` and `kmeans_clustering.py`)
+
+## Usage
+
+Run each script independently to see the respective machine learning task:
+
+```bash
+python linear_regression.py
+python logistic_regression.py
+python classification.py
+python kmeans_clustering.py
 
